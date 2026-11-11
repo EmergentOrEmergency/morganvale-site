@@ -201,4 +201,12 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morganvale.eu/notizie/trappola-della-memoria/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://morganvale.eu/en/news/the-memory-trap/"/>
 </url>
+<url><loc>https://morganvale.eu/notizie/hinton-chernobyl-dell-ai/</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://morganvale.eu/notizie/hinton-chernobyl-dell-ai/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://morganvale.eu/en/news/hinton-ai-chernobyl/"/>
+</url>
+<url><loc>https://morganvale.eu/en/news/hinton-ai-chernobyl/</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://morganvale.eu/notizie/hinton-chernobyl-dell-ai/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://morganvale.eu/en/news/hinton-ai-chernobyl/"/>
+</url>
 </urlset>
