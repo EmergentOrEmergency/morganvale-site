@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Are we underestimating the speed of AI? The loop, link by link — Before You Press Send · Morgan Vale</title>
-<meta name="description" content="A proof of the Riemann hypothesis verified by a machine and not yet read by a human being. Models helping to build their successors. Chips designed with AI. Humanoid robots in production. Lined up, they look like a loop feeding itself. We checked every link: what is proven, what is announced, what is a hypothesis.">
+<meta name="description" content="A proof of the Riemann hypothesis checked in Lean and now explained in a written preprint. Models helping to build their successors. Chips designed with AI. Humanoid robots in production. Lined up, they look like a loop feeding itself. We checked every link: what is proven, what is announced, what is a hypothesis.">
 <link rel="canonical" href="https://morganvale.eu/en/news/are-we-underestimating-the-speed/">
 <link rel="alternate" hreflang="it" href="https://morganvale.eu/notizie/stiamo-sottovalutando-la-velocita/">
 <link rel="alternate" hreflang="en" href="https://morganvale.eu/en/news/are-we-underestimating-the-speed/">
 <link rel="alternate" hreflang="x-default" href="https://morganvale.eu/notizie/stiamo-sottovalutando-la-velocita/">
 <meta property="og:title" content="Are we underestimating the speed of AI? The loop, link by link — Before You Press Send · Morgan Vale">
-<meta property="og:description" content="A proof of the Riemann hypothesis verified by a machine and not yet read by a human being. Models helping to build their successors. Chips designed with AI. Humanoid robots in production. Lined up, they look like a loop feeding itself. We checked every link: what is proven, what is announced, what is a hypothesis.">
+<meta property="og:description" content="A proof of the Riemann hypothesis checked in Lean and now explained in a written preprint. Models helping to build their successors. Chips designed with AI. Humanoid robots in production. Lined up, they look like a loop feeding itself. We checked every link: what is proven, what is announced, what is a hypothesis.">
 <meta property="og:url" content="https://morganvale.eu/en/news/are-we-underestimating-the-speed/">
-<meta property="og:image" content="https://morganvale.eu/assets/notizie/2026-12-01.jpg">
+<meta property="og:image" content="https://morganvale.eu/assets/notizie/2026-12-01-riemann-update.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Five links of a loop with their status. Mathematics: Riemann proof verified in Lean, 17 million lines, no readable version. Self-improvement: measured by METR, with caveats. Chips: AlphaChip in TPUs since 2020. Observability: open hypothesis. Robots: real but small production.">
+<meta property="og:image:alt" content="Five links of a loop with their status. Mathematics: Riemann proof checked in Lean, with a written account available as a preprint. Self-improvement: measured by METR, with caveats. Chips: AlphaChip in TPUs since 2020. Observability: open hypothesis. Robots: real but small production.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Morgan Vale">
 <meta property="og:locale" content="en_US">
@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="/caso.css">
 <link rel="stylesheet" href="/notizie.css">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Are we underestimating the speed of AI? The loop, link by link", "description": "A proof of the Riemann hypothesis verified by a machine and not yet read by a human being. Models helping to build their successors. Chips designed with AI. Humanoid robots in production. Lined up, they look like a loop feeding itself. We checked every link: what is proven, what is announced, what is a hypothesis.", "datePublished": "2026-12-01", "author": {"@type": "Person", "name": "Morgan Vale", "url": "https://morganvale.eu/en/"}, "publisher": {"@type": "Person", "name": "Morgan Vale", "url": "https://morganvale.eu/en/"}, "image": "https://morganvale.eu/assets/notizie/2026-12-01.jpg", "mainEntityOfPage": "https://morganvale.eu/en/news/are-we-underestimating-the-speed/", "isPartOf": {"@type": "Book", "name": "Before You Press Send"}, "inLanguage": "en", "citation": ["https://leanprover-community.github.io/blog/posts/riemann-hypothesis/", "https://math.mit.edu/~drew/grh/"]}
+{"@context":"https://schema.org","@type":"Article","headline":"Are we underestimating the speed of AI? The loop, link by link","description":"A proof of the Riemann hypothesis checked in Lean and now explained in a written preprint. Models helping to build their successors. Chips designed with AI. Humanoid robots in production. Lined up, they look like a loop feeding itself. We checked every link: what is proven, what is announced, what is a hypothesis.","datePublished":"2026-12-01","author":{"@type":"Person","name":"Morgan Vale","url":"https://morganvale.eu/en/"},"publisher":{"@type":"Person","name":"Morgan Vale","url":"https://morganvale.eu/en/"},"image":"https://morganvale.eu/assets/notizie/2026-12-01-riemann-update.jpg","mainEntityOfPage":"https://morganvale.eu/en/news/are-we-underestimating-the-speed/","isPartOf":{"@type":"Book","name":"Before You Press Send"},"inLanguage":"en","citation":["https://leanprover-community.github.io/blog/posts/riemann-hypothesis/","https://math.mit.edu/~drew/grh/","https://arxiv.org/abs/2611.38136v1","https://alpo.ge/remark.pdf"],"dateModified":"2026-12-03"}
 </script>
 <script data-goatcounter="https://morganvale.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -50,17 +50,18 @@
 <p class="caso-n"><a class="nz-back" href="/en/news/">← All notes</a></p>
 <p class="nz-data"><time datetime="2026-12-01">December 1, 2026</time></p>
 <h1>Are we underestimating the speed of AI? The loop, link by link</h1>
-<p class="caso-sub">A proof of the Riemann hypothesis verified by a machine and not yet read by a human being. Models helping to build their successors. Chips designed with AI. Humanoid robots in production. Lined up, they look like a loop feeding itself. We checked every link: what is proven, what is announced, what is a hypothesis.</p>
-<figure class="nz-img" style="margin:1.5rem 0"><img src="/assets/notizie/2026-12-01.jpg" alt="Five links of a loop with their status. Mathematics: Riemann proof verified in Lean, 17 million lines, no readable version. Self-improvement: measured by METR, with caveats. Chips: AlphaChip in TPUs since 2020. Observability: open hypothesis. Robots: real but small production." width="1200" height="630" style="width:100%;height:auto;border-radius:6px;display:block"></figure>
+<p class="caso-sub">A proof of the Riemann hypothesis checked in Lean and now explained in a written preprint. Models helping to build their successors. Chips designed with AI. Humanoid robots in production. Lined up, they look like a loop feeding itself. We checked every link: what is proven, what is announced, what is a hypothesis.</p>
+<p><small>Updated December 3, 2026: added Liu’s preprint and Alpöge’s note.</small></p>
+<figure class="nz-img" style="margin:1.5rem 0"><img src="/assets/notizie/2026-12-01-riemann-update.jpg" alt="Five links of a loop with their status. Mathematics: Riemann proof checked in Lean, with a written account available as a preprint. Self-improvement: measured by METR, with caveats. Chips: AlphaChip in TPUs since 2020. Observability: open hypothesis. Robots: real but small production." width="1200" height="630" style="width:100%;height:auto;border-radius:6px;display:block"></figure>
 <article class="nz-art">
 <section class="nz-sez nz-s-circolato"><h2>The question</h2>
 <p class="nz-circolato">Are we underestimating the speed of AI acceleration? Mathematics, self-improvement, hardware, less observable reasoning and robots are advancing together, and together they could form a self-reinforcing loop.</p>
 </section>
 <section class="nz-sez nz-s-documento"><h2>What the document says</h2>
-<p>The fact that opens the question dates from November 20, 2026. The mathematician Levent Alpöge released a proof of the Riemann hypothesis, one of the seven Millennium Prize Problems, written entirely in Lean, a language in which a computer checks every step. Terence Tao writes that Alpöge generated it using an internal AI model; the titles of later documents cite it as Alpöge&#x27;s work “with Claude.” According to news reports, Alpöge works with Anthropic and guided the model, which did not work on its own.</p>
+<p>On November 20, 2026, mathematician Levent Alpöge released a Lean proof of the Riemann hypothesis, one of the seven Millennium Prize Problems. In <a href="https://alpo.ge/remark.pdf">his note</a>, he credits Claude with helping discover and formalize the proof: Alpöge steered the research, while Claude suggested, among other things, the length of a chain of mathematical transformations used in the argument.</p>
 <p>The next day, November 21, the Lean FRO and the Mathlib Initiative, which maintain the language and its large mathematical library, stated that they have full confidence the proof is correct. They checked four things: that the statement matches the definition of the hypothesis already in the library, that the code compiles, that the theorem proved is exactly that statement, and that the proof passes several independent checkers.</p>
 <p>The size: 175,187 files, more than 17 million lines, without a single comment. Andrew Sutherland&#x27;s verification page at MIT adds that the generalized hypothesis is also proved for all Dirichlet L-functions, and that other families of L-functions are not covered. On November 29 the company Axiom published an extension to totally real fields, generated by a swarm of agents and only partly reviewed by its mathematicians; its Lean version depends on three published theorems, entered as axioms.</p>
-<p>What is missing: a proof a human being can read. It has not been published yet, and Tao expects that digesting it will take time. For the first time, a result of this weight is certain before it is understood.</p>
+<p>On November 27, <a href="https://arxiv.org/abs/2611.38136v1">Baiying Liu posted a written account</a> based on Sernau’s shorter arrangement. The preprint presents the argument without relying on the Lean formalization. Mathematicians now have a text to read and discuss; machine-checking the original proof and scrutinizing the written account remain separate steps.</p>
 </section>
 <section class="nz-sez nz-s-meccanismo"><h2>The loop, link by link</h2>
 <p>Self-improvement. On November 5 METR, an independent organization, estimated that Anthropic is improving its models, on well-specified tasks, at about twice the 2024–2025 rate, with uncertainty from 1.3 to 3 times, and that most of the acceleration, perhaps 80%, comes from AI itself. It is an estimate with much of the evidence redacted from the public. Status: measured, with caveats.</p>
@@ -70,13 +71,13 @@
 <p>Robots building data centers. We found no source describing it as a plan under way. Status: hypothesis.</p>
 </section>
 <section class="nz-sez nz-s-non_sappiamo"><h2>What we don&#x27;t know</h2>
-<p>What is inside the proof. Seventeen million lines without comments cannot be read: it can be verified, not yet understood. Tao&#x27;s first reading is that it uses the full power of modern developments in the Langlands program and arithmetic geometry. Mathematicians such as Granville and Radziwiłł, according to news reports, criticized precisely the lack of human understanding.</p>
-<p>How much came from the model and how much from the mathematician. The model&#x27;s name does not appear in the primary sources we read, nor does the cost of the computation. Alpöge&#x27;s announcement is a PDF we could not read.</p>
+<p>How much of the argument can be simplified, and which ideas might prove useful elsewhere. The preprint gives mathematicians a way in without starting from 17 million lines of Lean.</p>
+<p>How much of the work came from each collaborator. Alpöge’s note identifies Claude and describes one concrete contribution, but it does not quantify the model’s overall share or the computational cost.</p>
 <p>Whether the links really close. Each link, taken alone, is moving. That they weld into a loop that feeds itself without people is the post&#x27;s thesis, and it remains a hypothesis: none of the sources demonstrates it.</p>
 </section>
 <section class="nz-sez nz-s-pensiero"><h2>Morgan's take</h2>
 <p>The post&#x27;s question is the right one. But the most interesting answer is not “yes, faster than we think.” It is that speed is changing what checking means.</p>
-<p>Take the Riemann proof. The check worked: a machine verified what a machine wrote, and the Lean community wrote down precisely what it checked and what it did not. It is a model of honesty. But for now no human being can explain why it is true. We have certainty without understanding.</p>
+<p>Take the Riemann proof. Lean made it possible to check the formal argument before a written account circulated. Now that there is one, the question changes: how long does it take to understand which ideas make the proof work and try them elsewhere?</p>
 <p>It is the same pattern as METR, which saw evidence the public cannot see, and as the memory trap, where an agent applies a rule nobody gave it. In all three cases the question is not how fast AI is running. It is who can still look inside, and how much time they need to do it.</p>
 </section>
 <section class="nz-sez nz-s-capitolo"><h2>The chapter in the book</h2>
@@ -86,6 +87,8 @@
 <aside class="nz-sez nz-fonti"><h2>Sources</h2>
 <ul class="lista-fonti">
 <li><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/" rel="noopener" target="_blank">Lean FRO and Mathlib Initiative, Lean verification of the Riemann Hypothesis (November 21, 2026)</a></li>
+<li><a href="https://arxiv.org/abs/2611.38136v1" rel="noopener" target="_blank">Baiying Liu, written account of the Riemann proof (preprint, November 27, 2026)</a></li>
+<li><a href="https://alpo.ge/remark.pdf" rel="noopener" target="_blank">Levent Alpöge, note on Claude’s contribution</a></li>
 <li><a href="https://math.mit.edu/~drew/grh/" rel="noopener" target="_blank">Andrew Sutherland (MIT), verification page for the RH and GRH proof</a></li>
 <li><a href="https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/" rel="noopener" target="_blank">Terence Tao, blog (November 20, 2026)</a></li>
 <li><a href="https://hexagonmath.org/2611.01389v1" rel="noopener" target="_blank">Axiom, The Extended Riemann Hypothesis for Dedekind zeta functions of totally real fields (November 29, 2026) and Lean repository</a></li>
