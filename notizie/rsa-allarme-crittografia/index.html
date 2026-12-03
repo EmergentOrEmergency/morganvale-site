@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSA è stato rotto? La domanda che banche e industrie non possono rimandare · Morgan Vale</title>
+<meta name="description" content="NSA e grandi aziende chiedono di accelerare la migrazione post-quantistica. Che cosa sappiamo di RSA e che cosa cambia per banche, industria e password.">
+<link rel="canonical" href="https://morganvale.eu/notizie/rsa-allarme-crittografia/">
+<link rel="alternate" hreflang="it" href="https://morganvale.eu/notizie/rsa-allarme-crittografia/">
+<link rel="alternate" hreflang="en" href="https://morganvale.eu/en/news/rsa-cryptography-warning/">
+<link rel="alternate" hreflang="x-default" href="https://morganvale.eu/notizie/rsa-allarme-crittografia/">
+<meta property="og:title" content="RSA è stato rotto? La domanda che banche e industrie non possono rimandare · Morgan Vale">
+<meta property="og:description" content="NSA e grandi aziende chiedono di accelerare la migrazione post-quantistica. Che cosa sappiamo di RSA e che cosa cambia per banche, industria e password.">
+<meta property="og:url" content="https://morganvale.eu/notizie/rsa-allarme-crittografia/">
+<meta property="og:image" content="https://morganvale.eu/assets/cover.webp">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Morgan Vale">
+<meta property="og:locale" content="it_IT">
+<meta property="article:published_time" content="2026-12-03">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/caso.css">
+<link rel="stylesheet" href="/notizie.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"RSA è stato rotto? La domanda che banche e industrie non possono rimandare","description":"NSA e grandi aziende chiedono di accelerare la migrazione post-quantistica. Che cosa sappiamo di RSA e che cosa cambia per banche, industria e password.","datePublished":"2026-12-03","author":{"@type":"Person","name":"Morgan Vale","url":"https://morganvale.eu/"},"publisher":{"@type":"Person","name":"Morgan Vale"},"mainEntityOfPage":"https://morganvale.eu/notizie/rsa-allarme-crittografia/","inLanguage":"it","citation":["https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/","https://www.anthropic.com/news/joint-statement-post-quantum-cryptography","https://news.sulat.com/2026/12/03/cloudflare-prince-briefing/","https://blog.cloudflare.com/pq-is-still-safe/","https://www.rfc-editor.org/rfc/rfc8446","https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/","https://pages.nist.gov/800-63-4/sp800-63b.html"]}
+</script>
+<script data-goatcounter="https://morganvale.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class="caso notizie-pg nz-scheda">
+<header class="top">
+  <a class="brand" href="/">Morgan Vale</a>
+  <nav>
+    <a href="/#storie">Tutte le storie</a>
+    <span class="lang" role="group" aria-label="Language"><a href="/notizie/rsa-allarme-crittografia/" hreflang="it" lang="it" aria-current="true">IT</a><a href="/en/news/rsa-cryptography-warning/" hreflang="en" lang="en">EN</a></span><script>document.currentScript.previousElementSibling.addEventListener('click',function(e){var a=e.target.closest('a[lang]');if(a)try{localStorage.setItem('mv-lang',a.lang)}catch(_){}})</script>
+    <a class="cta-small" href="/#leggi">Leggilo</a>
+  </nav>
+</header>
+
+<main class="caso-main nz-main">
+<p class="caso-n"><a class="nz-back" href="/notizie/">← Tutte le schede</a></p>
+<p class="nz-data"><time datetime="2026-12-03">3 dicembre 2026</time></p>
+<h1>RSA è stato rotto? La domanda che banche e industrie non possono rimandare</h1>
+<p class="caso-sub">La NSA chiede di accelerare la migrazione post-quantistica. Il CEO di Cloudflare tira in ballo RSA e curve ellittiche. Le due cose non equivalgono alla prova che qualcuno abbia già forzato la crittografia che usiamo ogni giorno.</p>
+<figure class="nz-img" style="margin:1.5rem 0"><img src="/assets/notizie/2026-12-03-rsa.svg" alt="" width="1200" height="630" style="width:100%;height:auto;border-radius:6px;display:block"></figure>
+<article class="nz-art">
+<p>Se domani una banca dovesse sostituire i sistemi con cui firma e autentica i propri messaggi, quanto ci metterebbe? Non basta aggiornare l’app. Bisogna sapere quali sistemi usano quelle chiavi, quali partner devono riconoscere le nuove firme e quali apparati non si possono aggiornare senza sostituirli. È questa la domanda che rende serio l’allarme di questi giorni, anche senza una dimostrazione pubblica che RSA sia stato rotto.</p>
+<section class="nz-sez nz-s-documento"><h2>Che cosa è stato annunciato</h2>
+<p>Il 2 dicembre, NSA, CISA e l’ufficio cyber della Casa Bianca hanno dichiarato che alcune aziende AI hanno segnalato in via riservata scoperte che incidono sulla sicurezza di <strong>alcuni sistemi crittografici in uso</strong>. Nello stesso comunicato, le agenzie dicono di non ravvisare una minaccia immediata e diffusa. Otto aziende, tra cui Cloudflare, Anthropic, OpenAI, Google e Microsoft, hanno appoggiato la richiesta di accelerare il passaggio agli standard post-quantistici del NIST. <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">Comunicazione delle agenzie USA</a> · <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Dichiarazione delle otto aziende</a></p>
+<p>Matthew Prince, CEO di Cloudflare, si è spinto più in là: dopo un briefing riservato ha indicato RSA e la crittografia a curve ellittiche come tecnologie da considerare potenzialmente esposte. Ha anche distinto quel briefing dai risultati teorici sui reticoli discussi nei giorni precedenti. Al 3 dicembre non è stata resa pubblica una dimostrazione verificabile di un attacco pratico e generalizzabile contro RSA-2048 o contro le curve ellittiche in uso. <a href="https://news.sulat.com/2026/12/03/cloudflare-prince-briefing/">Le dichiarazioni di Prince e il loro contesto</a> · <a href="https://blog.cloudflare.com/pq-is-still-safe/">L’analisi di Cloudflare sul lavoro teorico precedente</a></p>
+</section>
+<section class="nz-sez nz-s-meccanismo"><h2>Dove si sentirebbe l’impatto</h2>
+<p><strong>Banche.</strong> La prima domanda è <em>quale funzione</em> dipende dall’algoritmo: la riservatezza di un collegamento o l’autenticità di un ordine? Sono problemi diversi. Per esempio, un problema nelle firme dei certificati non renderebbe automaticamente leggibile il traffico TLS 1.3 già registrato. Ma potrebbe costringere banche e fornitori a sostituire certificati, chiavi e apparati che devono continuare a funzionare insieme. <a href="https://www.rfc-editor.org/rfc/rfc8446">Specifica TLS 1.3</a></p>
+<p><strong>Industria.</strong> Una macchina può avere ancora dieci anni di vita utile e accettare soltanto firmware verificato con un algoritmo fissato all’origine. Aggiornare il server è una cosa; cambiare il modo in cui un dispositivo decide di quale firmware fidarsi è un’altra. Qui avere un inventario e chiedere un piano ai fornitori vale più di aspettare la conferma di un attacco. <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">Indicazioni operative NSA</a></p>
+<p><strong>Password.</strong> Questo allarme non è di per sé un motivo per cambiarle tutte. RSA e le curve ellittiche non sono il normale meccanismo con cui un servizio conserva le password. Se un fornitore confermasse un’esposizione, segui le indicazioni nell’app o sul sito ufficiale, non un link ricevuto per email. <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">Linee guida NIST sull’autenticazione</a></p>
+</section>
+<section class="nz-sez nz-s-morgan"><h2>Il punto</h2>
+<p>Per anni il calendario della migrazione ha avuto come riferimento un computer quantistico abbastanza potente. L’AI aggiunge una seconda incognita: una scorciatoia matematica potrebbe arrivare prima dell’hardware che stavamo aspettando. È uno scenario, non ciò che i comunicati hanno dimostrato.</p>
+<p>La buona notizia è che non serve indovinare la data. Serve sapere dove sono le proprie dipendenze crittografiche, quali si possono sostituire e quanto tempo richiede farlo. È questo il senso della <em>crypto-agility</em>. La domanda da fare oggi a un fornitore è semplice: <strong>se domani dobbiamo cambiare algoritmo, che cosa dobbiamo cambiare insieme a lui?</strong></p>
+</section>
+<aside class="nz-box nz-fonti"><h2>Fonti</h2><ul class="lista-fonti"><li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" rel="noopener" target="_blank">Comunicazione delle agenzie USA</a></li>
+<li><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" rel="noopener" target="_blank">Dichiarazione delle otto aziende</a></li>
+<li><a href="https://news.sulat.com/2026/12/03/cloudflare-prince-briefing/" rel="noopener" target="_blank">Le dichiarazioni di Prince e il loro contesto</a></li>
+<li><a href="https://blog.cloudflare.com/pq-is-still-safe/" rel="noopener" target="_blank">L’analisi di Cloudflare sul lavoro teorico precedente</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc8446" rel="noopener" target="_blank">Specifica TLS 1.3</a></li>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" rel="noopener" target="_blank">Indicazioni operative NSA</a></li>
+<li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener" target="_blank">Linee guida NIST sull’autenticazione</a></li></ul></aside>
+</article>
+<div class="nz-leggi"><p class="nz-leggi-t">Leggi il libro</p><p>Il metodo è sempre lo stesso: il titolo contro il documento originale.</p><div class="buy"><a class="btn" href="/go/?p=it-ebook&amp;c=notizie" rel="nofollow sponsored">Ebook · 5,99 €</a> <a class="btn ghost" href="/go/?p=it-cartaceo&amp;c=notizie" rel="nofollow sponsored">Cartaceo · 15,50 €</a></div></div>
+<nav class="caso-nav" aria-label="Altre schede"><a href="/notizie/stiamo-sottovalutando-la-velocita/">← Stiamo sottovalutando la velocità dell’AI?</a></nav>
+</main>
+
+<footer>
+  <p>© 2026 Morgan Vale. <span class="muted">Il volto e la voce di Morgan Vale nei video e nei podcast, e i video di sfondo del sito, sono generati con AI.</span></p>
+</footer>
+</body>
+</html>

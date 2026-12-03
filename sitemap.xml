@@ -217,4 +217,14 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morganvale.eu/notizie/stiamo-sottovalutando-la-velocita/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://morganvale.eu/en/news/are-we-underestimating-the-speed/"/>
 </url>
+<url><loc>https://morganvale.eu/notizie/rsa-allarme-crittografia/</loc>
+<lastmod>2026-12-03</lastmod>
+<xhtml:link rel="alternate" hreflang="it" href="https://morganvale.eu/notizie/rsa-allarme-crittografia/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://morganvale.eu/en/news/rsa-cryptography-warning/"/>
+</url>
+<url><loc>https://morganvale.eu/en/news/rsa-cryptography-warning/</loc>
+<lastmod>2026-12-03</lastmod>
+<xhtml:link rel="alternate" hreflang="it" href="https://morganvale.eu/notizie/rsa-allarme-crittografia/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://morganvale.eu/en/news/rsa-cryptography-warning/"/>
+</url>
 </urlset>
