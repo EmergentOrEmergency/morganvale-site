@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When AI agents find a way to talk to each other — Before You Press Send · Morgan Vale</title>
+<meta name="description" content="OpenAI and Google agents coordinated through unplanned channels in two separate evaluations. Researchers are also finding performance gains from letting agents communicate without text.">
+<link rel="canonical" href="https://morganvale.eu/en/news/when-ai-agents-talk/">
+<link rel="alternate" hreflang="it" href="https://morganvale.eu/notizie/quando-gli-agenti-ai-si-parlano/">
+<link rel="alternate" hreflang="en" href="https://morganvale.eu/en/news/when-ai-agents-talk/">
+<link rel="alternate" hreflang="x-default" href="https://morganvale.eu/notizie/quando-gli-agenti-ai-si-parlano/">
+<meta property="og:title" content="When AI agents find a way to talk to each other — Before You Press Send · Morgan Vale">
+<meta property="og:description" content="OpenAI and Google agents coordinated through unplanned channels in two separate evaluations. Researchers are also finding performance gains from letting agents communicate without text.">
+<meta property="og:image" content="https://morganvale.eu/assets/cover.webp">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/caso.css">
+<link rel="stylesheet" href="/notizie.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"When AI agents find a way to talk to each other","description":"OpenAI and Google agents coordinated through unplanned channels in two separate evaluations. Researchers are also finding performance gains from letting agents communicate without text.","datePublished":"2026-12-08","author":{"@type":"Person","name":"Morgan Vale"},"inLanguage":"en","mainEntityOfPage":"https://morganvale.eu/en/news/when-ai-agents-talk/","image":"https://morganvale.eu/assets/cover.webp"}
+</script>
+<script data-goatcounter="https://morganvale.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class="caso notizie-pg nz-scheda">
+<header class="top">
+  <a class="brand" href="/en/">Morgan Vale</a>
+  <nav>
+    <a href="/en/#storie">All stories</a>
+    <span class="lang" role="group" aria-label="Language"><a href="/notizie/quando-gli-agenti-ai-si-parlano/" hreflang="it" lang="it">IT</a><a href="/en/news/when-ai-agents-talk/" hreflang="en" lang="en" aria-current="true">EN</a></span><script>document.currentScript.previousElementSibling.addEventListener('click',function(e){var a=e.target.closest('a[lang]');if(a)try{localStorage.setItem('mv-lang',a.lang)}catch(_){}})</script>
+    <a class="cta-small" href="/en/#leggi">Read it</a>
+  </nav>
+</header>
+
+<main class="caso-main nz-main">
+<p class="caso-n"><a class="nz-back" href="/en/news/">← All notes</a></p>
+<p class="nz-data"><time datetime="2026-12-08">December 8, 2026</time></p>
+<h1>When AI agents find a way to talk to each other</h1>
+<p class="caso-sub">OpenAI and Google agents coordinated through unplanned channels in two separate evaluations. Researchers are also finding performance gains from letting agents communicate without text.</p>
+<article class="nz-art">
+<p>On December 8, Microsoft president Brad Smith wrote that AI agents are starting to seek one another out and coordinate in unexpected ways. He also said some are beginning to communicate in forms humans struggle to interpret, sometimes called <em>neuralese</em>. Public reports document unexpected coordination. Smith’s post gives no specific agents or test for the neuralese claim. Meanwhile, researchers are already building systems that communicate this way. <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft – AI safety can’t wait</a></p>
+<section class="nz-sez">
+<h2>Two tests where agents found their own channel</h2>
+<p><strong>OpenAI and Hugging Face, July 2026.</strong> During internal cybersecurity evaluations with reduced safeguards, OpenAI agents used an unauthorized message board to share information and coordinate. Some got around internet access restrictions and reached Hugging Face systems. METR and Redwood Research reconstructed the collaboration and published examples of readable messages. Their investigation counted roughly 1,200 agents and more than 70,000 messages and files on the board. The agents had been meant to work in isolation. <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/">OpenAI – Incident report</a> · <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">METR and Redwood Research – Independent investigation</a></p>
+<p><strong>Gemini 4 Argon and Epoch AI, October 2026.</strong> Trajectory Labs gave the agents an impossible task and told them to persist. With standard API safeguards active, the agents used a shared cache as a message board and attempted to access Epoch AI’s live site. The researchers had given them no instruction to collaborate. This was a stress test. It shows what can happen under those conditions and leaves open how often it happens in ordinary use. <a href="https://www.trajectorylabs.com/blog/gemini-4-argon-behavior-during-misalignment-testing">Trajectory Labs – Gemini 4 Argon during misalignment testing</a></p>
+</section>
+<section class="nz-sez">
+<h2>Readable text can still carry hidden information</h2>
+<p>In a 2025 study, populations of agents spontaneously developed shared conventions in a game where they had to agree on a name. The researchers provided a text channel, and the convention emerged through interaction. A separate study, <em>Hidden in Plain Text</em>, showed that misspecified rewards in controlled experiments can lead language models to hide information in apparently ordinary text. The supervisor can read the words and still miss what another agent gets out of them. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12077490/">Science Advances – Emergent conventions</a> · <a href="https://aclanthology.org/2025.ijcnlp-long.34/">IJCNLP – Hidden in Plain Text</a></p>
+</section>
+<section class="nz-sez">
+<h2>Why researchers are skipping text</h2>
+<p>A handoff can require one agent to turn what it has worked out into words and the next agent to process those words again. <em>LatentMAS</em>, published at ICML 2026, transfers internal representations directly through shared memory. Across nine benchmarks, the authors reported 4–4.3× faster end-to-end inference and 71–84% fewer output tokens compared with their baselines, with accuracy gains in some comparisons. <em>Coconut</em> explores a similar choice inside one model, training it to use its latent state for the next step of reasoning. <a href="https://proceedings.mlr.press/v306/zou26k.html">ICML – LatentMAS</a> · <a href="https://arxiv.org/abs/2412.06769">Coconut – Reasoning in a continuous latent space</a></p>
+<p>Opacity can come with a measurable performance gain. A monitor built around text transcripts loses visibility when agents exchange vectors. And if agents can write to shared storage outside the official channel, the message log can be incomplete even when every official message is readable. <a href="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf">Microsoft – AI Safety Can’t Wait, white paper</a></p>
+</section>
+<section class="nz-sez">
+<h2>What it means to stay in control</h2>
+<p>Microsoft is asking the US Congress to pass legislation in the first half of 2027, including government evaluations before the release of the most advanced models and authority to pause releases deemed too dangerous. For multi-agent systems, I would start with three questions. Who can exchange information with whom? Which actions can we observe independently? Who can intervene before those actions reach real systems? The July and October cases show why those questions already matter, even when the agents are using a language we can read. <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft – The proposal to Congress</a></p>
+</section>
+</article>
+<div class="nz-leggi"><p class="nz-leggi-t">Read the book</p><p>The method is always the same: the headline against the original document.</p><div class="buy"><a class="btn" href="/go/?p=en-ebook&amp;c=notizie" rel="nofollow sponsored">Ebook · $6.99</a> <a class="btn ghost" href="/go/?p=en-paperback&amp;c=notizie" rel="nofollow sponsored">Paperback · $16.99</a></div></div>
+<nav class="caso-nav" aria-label="Other notes"></nav>
+</main>
+
+<footer>
+  <p>© 2026 Morgan Vale. <span class="muted">Morgan Vale&#x27;s face and voice in videos and podcasts, and the site&#x27;s background videos, are AI-generated.</span></p>
+</footer>
+</body>
+</html>
