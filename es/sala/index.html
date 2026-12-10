@@ -15,15 +15,13 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/stage.css">
 <link rel="stylesheet" href="/sala/sala.css">
 <noscript><style>html,body.sala{height:auto!important;overflow:auto!important}#c,.film,.intro-msg,.caption,.hint,.pad,.stage{display:none!important}#sala-fallback{display:block!important}</style></noscript>
 <script>
-/* paracadute: se la sala 3D non parte (WebGL assente, CDN bloccato, errore, o nessuna prima scena dopo 6 s), mostra la versione semplice */
+/* paracadute: se la sala 3D non parte (WebGL assente, libreria non disponibile, errore, o nessuna prima scena dopo 6 s), mostra la versione semplice */
 (function(){
   var d=document.documentElement;
   function mostra(){

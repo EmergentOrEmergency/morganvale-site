@@ -31,7 +31,7 @@ async function main() {
   if (!webgl()) return fail(S.fail_gl);
   let THREE;
   try {
-    THREE = await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js");
+    THREE = await import("/assets/vendor/three-0.160.0.module.min.js");
   } catch (e) {
     return fail(S.fail_load);
   }
